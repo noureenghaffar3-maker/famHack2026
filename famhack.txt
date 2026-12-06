@@ -1,0 +1,5 @@
+Build the Sahulat services platform as a secure full-stack product. Customers book home and health services, providers manage jobs in
+
+real time, and admins run the marketplace. Every sensitive action is checked on the backend by role and ownership. use only mern not a socet
+https://drive.google.com/file/d/1mterKsoU5_hy8W0ZMgFOdfRYAdXjoZMt/view?pli=1 
+https://drive.google.com/file/d/1BV0ZYdaRLEg7342Wk97ragY0Lbd1OJPd

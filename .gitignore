@@ -1,0 +1,42 @@
+# dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+server/.env
+client/.env
+
+# build output
+dist/
+dist-ssr/
+build/
+client/dist/
+
+# runtime uploads (keep folder, ignore files)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# local MongoDB data directory
+.mongo-data/
+server/.mongo-data/
+
+# logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# test / coverage
+coverage/

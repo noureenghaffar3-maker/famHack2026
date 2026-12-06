@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-slate-50 font-sans text-slate-700 antialiased;
+    background-image:
+      radial-gradient(at 0% 0%, rgba(215, 240, 228, 0.55) 0px, transparent 45%),
+      radial-gradient(at 100% 0%, rgba(251, 247, 239, 0.8) 0px, transparent 45%);
+    background-attachment: fixed;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-sahulat-ink;
+  }
+  ::selection {
+    @apply bg-sahulat-green/20 text-sahulat-greenDark;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-sahulat-green ring-offset-2 ring-offset-white;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-slate-300;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-400;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex min-h-[44px] cursor-pointer items-center justify-center gap-2 rounded-2xl bg-sahulat-greenDark px-5 py-2.5 text-sm font-semibold text-white transition duration-200 hover:bg-sahulat-green focus-visible:ring-sahulat-green disabled:pointer-events-none disabled:opacity-50;
+  }
+  .btn-blue {
+    @apply inline-flex min-h-[44px] cursor-pointer items-center justify-center gap-2 rounded-2xl bg-sahulat-blue px-5 py-2.5 text-sm font-semibold text-white transition duration-200 hover:bg-sahulat-ink focus-visible:ring-sahulat-blue disabled:pointer-events-none disabled:opacity-50;
+  }
+  .btn-outline {
+    @apply inline-flex min-h-[44px] cursor-pointer items-center justify-center gap-2 rounded-2xl border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 transition duration-200 hover:border-sahulat-green/50 hover:bg-slate-50 hover:text-sahulat-greenDark disabled:pointer-events-none disabled:opacity-50;
+  }
+  .btn-danger {
+    @apply inline-flex min-h-[44px] cursor-pointer items-center justify-center gap-2 rounded-2xl bg-rose-600 px-5 py-2.5 text-sm font-semibold text-white transition duration-200 hover:bg-rose-700 focus-visible:ring-rose-500 disabled:pointer-events-none disabled:opacity-50;
+  }
+  .btn-sm {
+    @apply min-h-[36px] rounded-xl px-3 py-1.5 text-xs;
+  }
+
+  .card {
+    @apply rounded-3xl border border-slate-200/70 bg-white shadow-sm;
+  }
+  .card-hover {
+    @apply transition duration-200 hover:border-sahulat-green/25 hover:shadow-card;
+  }
+
+  .input {
+    @apply min-h-[44px] w-full rounded-2xl border border-slate-200 bg-white px-4 py-2.5 text-base text-slate-800 shadow-sm placeholder-slate-400 transition focus:border-sahulat-green focus:outline-none focus:ring-4 focus:ring-sahulat-green/15;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-semibold text-slate-700;
+  }
+  .error {
+    @apply mt-1 text-xs font-medium text-rose-600;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-sahulat-green/15 bg-sahulat-green/5 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-sahulat-greenDark;
+  }
+  .gradient-text {
+    @apply bg-gradient-to-r from-sahulat-greenDark via-sahulat-green to-sahulat-blue bg-clip-text text-transparent;
+  }
+  .glass {
+    @apply border border-white/60 bg-white/70 backdrop-blur-xl;
+  }
+  .icon-btn {
+    @apply grid h-11 w-11 cursor-pointer place-items-center rounded-2xl text-slate-600 transition hover:bg-slate-100 hover:text-sahulat-ink focus-visible:ring-sahulat-green;
+  }
+  .link-subtle {
+    @apply font-semibold text-sahulat-green transition hover:text-sahulat-greenDark hover:underline;
+  }
+  .skeleton {
+    @apply animate-shimmer rounded-2xl bg-slate-200/70;
+    background-image: linear-gradient(
+      90deg,
+      rgba(226, 232, 240, 0.4) 0%,
+      rgba(248, 250, 252, 0.9) 50%,
+      rgba(226, 232, 240, 0.4) 100%
+    );
+    background-size: 200% 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
