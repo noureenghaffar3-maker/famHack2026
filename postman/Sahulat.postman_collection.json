@@ -479,7 +479,15 @@
           "request": {
             "method": "GET",
             "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
-            "url": "{{baseUrl}}/admin/reports/bookings.csv"
+            "url": "{{baseUrl}}/admin/reports/bookings.csv?status=all&category=all"
+          }
+        },
+        {
+          "name": "Export bookings PDF",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/admin/reports/bookings.pdf?status=all&category=all"
           }
         },
         {

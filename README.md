@@ -215,6 +215,7 @@ The seeder imports the **entire clean Sahulat Data Pack** from `server/data/`:
 | `reviews.csv` | 2,274 reviews; provider rating aggregates recomputed from real reviews |
 | `provider_availability.csv` | 3,166 availability slots (deduplicated, unique constraints enforced) |
 | `sahulat_policies_faq.md` | kept as the reference policy document |
+| `bookings_lookup.xlsx`, `customer_requests.xlsx` | kept as reference lookups (not imported) |
 
 The 3 demo accounts and their 8 demo bookings are layered on top for the live demo. The `messy/` files were reviewed to understand planted issues (duplicates, spelling variants, mixed dates, text amounts, etc.) but are not imported — the platform consumes the `clean/` versions.
 
